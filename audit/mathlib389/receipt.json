@@ -324,6 +324,11 @@
       "Quot.sound",
       "propext"
     ],
+    "CertifiedSelmer.Mathlib389.CubicField.explicitClass_eq_chosen_of_norm_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "CertifiedSelmer.Mathlib389.CubicField.explicitClass_eq_of_mul_square": [
       "Classical.choice",
       "Quot.sound",
@@ -340,6 +345,11 @@
       "propext"
     ],
     "CertifiedSelmer.Mathlib389.CubicField.fieldSquareclassNorm_eq_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.fieldSquareclassNorm_eq_one_iff": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -721,7 +731,7 @@
   "selmer_exactness_formalized": false,
   "source_sha256": {
     "../lean/CertifiedSelmer/FullDescent389.lean": "22167708af1e5825aeb760a6eb6f6ebd560ce3b38bc74d1f07abacee066c155e",
-    "Audit.lean": "2652773d85c1c51e38add2c9d341e446758dc3dc3c5ebc9c0276d8a7d9f4e1da",
+    "Audit.lean": "89bd579c15552ad8f5278a03d7f44a3e3ff4b86e1f0138f26a67193e2a512802",
     "ClassNumber389.lean": "df1f52f7e5a0a06762906cafeb2ae5e8bb5a9f8ca541c4578e846fc522cbe1a4",
     "ClassNumber389Tests.lean": "aa050c03d9aae9b97cbc3d898ed1891fc91d07cfb1dfdcb0c236058adbfae108",
     "CubicField389.lean": "1b23d04ea92fadd583b99e7d90a448cf85448f8a67921eaad802da0ffcad8739",
@@ -729,7 +739,7 @@
     "Curve389.lean": "dddb0896d158bea9104301a4ea9220fc046ebcd3f1594bd2baee8ae2f664f4f4",
     "DivisionSquareclasses389.lean": "b85fd7b4ae1b08d43e44b74de20027187057883c383ce79ca9aa10bbc8760035",
     "GlobalKummer389.lean": "3b2f70ebeb8ea2a5cc0b79daf5b0ffcdf8acddabe42ba1dd5ff37b58e5328945",
-    "KummerSquareclasses389.lean": "a5e214487284b0c61b5c400416a195c35cd445479b2cc8c0e3f19e5773100d94",
+    "KummerSquareclasses389.lean": "88cd7c9c9c53452655fa6cb91960b7f09fc912a129cfcf4a5db57f2aea6b09f3",
     "LocalConditions389.lean": "2929b328d459ea7665252ecb470e0b398eeff57adf0d6a40056375aba7978d7e",
     "UnitSquareclasses389.lean": "c322fd0ec6e168036807b6baeb5843bf68b7a0cdd3d217a48d996e3373901185",
     "UnitSquareclasses389Tests.lean": "76f5ab2223b024f97aafbac7df31941ef2107c12213405b75797496d3ae57327",

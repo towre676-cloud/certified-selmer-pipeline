@@ -160,3 +160,5 @@ The separate [modern cohomological specialization](../formal_tauceti/README.md)
 uses a pinned external Tau Ceti snapshot. Its proof environment does not
 yet import these older arithmetic modules, so the two proof developments
 must not be presented as one completed kernel-checked Selmer/Sha theorem.
+
+The arithmetic interface `explicitClass_eq_chosen_of_norm_kernel` consumes norm-kernel membership directly. The theorem `fieldSquareclassNorm_eq_one_iff` extracts the square-norm witness from the quotient condition; no separate square-norm assumption has to be supplied by a Selmer caller.

@@ -139,3 +139,5 @@ import DivisionSquareclasses389
 #print axioms CertifiedSelmer.Mathlib389.CubicField.divisionSquareclass_mem_norm_kernel_iff
 #print axioms CertifiedSelmer.Mathlib389.CubicField.divisionAlgebraEquiv_x_sub_root
 #print axioms CertifiedSelmer.Mathlib389.CubicField.divisionSquareclass_x_sub_root
+#print axioms CertifiedSelmer.Mathlib389.CubicField.fieldSquareclassNorm_eq_one_iff
+#print axioms CertifiedSelmer.Mathlib389.CubicField.explicitClass_eq_chosen_of_norm_kernel

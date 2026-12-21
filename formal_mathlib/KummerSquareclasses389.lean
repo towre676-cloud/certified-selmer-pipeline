@@ -38,6 +38,17 @@ theorem fieldSquareclassNorm_eq_one {a : K} (ha : a ≠ 0)
   change q ^ 2 = Algebra.norm ℚ a
   simpa [pow_two] using hq.symm
 
+/-- Norm-kernel membership supplies the square-norm hypothesis used by the arithmetic reduction. -/
+theorem fieldSquareclassNorm_eq_one_iff {a : K} (ha : a ≠ 0) :
+    fieldSquareclassNorm (explicitClass a ha) = 1 ↔ IsSquare (Algebra.norm ℚ a) := by
+  constructor
+  · intro h
+    obtain ⟨u, hu⟩ := (QuotientGroup.eq_one_iff _).mp h
+    have hc := congrArg (fun v : ℚˣ ↦ (v : ℚ)) hu
+    change (u : ℚ) ^ 2 = Algebra.norm ℚ a at hc
+    exact ⟨(u : ℚ), by simpa [pow_two] using hc.symm⟩
+  · exact fieldSquareclassNorm_eq_one ha
+
 theorem explicitClass_eq_of_mul_square {a b z : K} (ha : a ≠ 0) (hb : b ≠ 0)
     (hz : z ≠ 0) (h : a * z ^ 2 = b) : explicitClass a ha = explicitClass b hb := by
   apply QuotientGroup.eq.mpr
@@ -90,5 +101,14 @@ theorem explicitClass_eq_chosen_of_even_away_dyadic {a : K} (ha : a ≠ 0)
     ∃ i : Fin 4, explicitClass a ha = chosenPointClass i := by
   obtain ⟨i, z, hz, h⟩ := global_point_of_even_away_dyadic ha hn he
   exact ⟨i, explicitClass_eq_of_mul_square ha _ hz h⟩
+
+/-- The final arithmetic interface consumes norm-kernel membership and parity away from 2. -/
+theorem explicitClass_eq_chosen_of_norm_kernel {a : K} (ha : a ≠ 0)
+    (hn : explicitClass a ha ∈ fieldSquareclassNorm.ker)
+    (he : ∀ v : HeightOneSpectrum (𝓞 K), v ≠ dyadicPlace →
+      Even (FractionalIdeal.count K v (FractionalIdeal.spanSingleton (𝓞 K)⁰ a))) :
+    ∃ i : Fin 4, explicitClass a ha = chosenPointClass i :=
+  explicitClass_eq_chosen_of_even_away_dyadic ha
+    ((fieldSquareclassNorm_eq_one_iff ha).mp hn) he
 
 end CertifiedSelmer.Mathlib389.CubicField
