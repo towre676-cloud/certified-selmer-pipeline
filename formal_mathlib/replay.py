@@ -15,7 +15,9 @@ from audit_lean import check_axiom_log
 def command(args, log):
     result=subprocess.run(args,cwd=ROOT,text=True,capture_output=True)
     (OUTPUT/log).write_text(result.stdout+result.stderr)
-    if result.returncode:raise RuntimeError(f'{log} failed; see audit/mathlib389/{log}')
+    if result.returncode:
+        print(result.stdout+result.stderr, flush=True)
+        raise RuntimeError(f'{log} failed; see audit/mathlib389/{log}')
     return result.stdout+result.stderr
 
 def main():
