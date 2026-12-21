@@ -1,4 +1,4 @@
-import UnitSquareclasses389
+import GlobalKummer389
 #print axioms CertifiedSelmer.Mathlib389.divisionCubic_monic
 #print axioms CertifiedSelmer.Mathlib389.divisionCubic_no_rat_root
 #print axioms CertifiedSelmer.Mathlib389.affine_not_two_torsion
@@ -97,3 +97,15 @@ import UnitSquareclasses389
 #print axioms CertifiedSelmer.Mathlib389.CubicField.unit_squareclass_eq_one_iff
 #print axioms CertifiedSelmer.Mathlib389.CubicField.exists_norm_one_unit_of_even_valuations
 #print axioms CertifiedSelmer.Mathlib389.CubicField.four_descent_representatives
+
+#print axioms CertifiedSelmer.Mathlib389.CubicField.pointP
+#print axioms CertifiedSelmer.Mathlib389.CubicField.pointQ
+#print axioms CertifiedSelmer.Mathlib389.CubicField.pointR
+#print axioms CertifiedSelmer.Mathlib389.CubicField.scaled_equation
+#print axioms CertifiedSelmer.Mathlib389.CubicField.descentValue_P
+#print axioms CertifiedSelmer.Mathlib389.CubicField.descentValue_Q
+#print axioms CertifiedSelmer.Mathlib389.CubicField.descentValue_R
+#print axioms CertifiedSelmer.Mathlib389.CubicField.beta_sub_three_ne_zero
+#print axioms CertifiedSelmer.Mathlib389.CubicField.descentValue_chosen_ne_zero
+#print axioms CertifiedSelmer.Mathlib389.CubicField.representative_has_global_point
+#print axioms CertifiedSelmer.Mathlib389.CubicField.global_point_of_even_valuations
