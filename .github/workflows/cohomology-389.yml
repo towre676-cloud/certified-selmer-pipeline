@@ -30,7 +30,7 @@ jobs:
         working-directory: formal_tauceti
         env:
           LAKE_ARTIFACT_CACHE: 'true'
-        run: lake build +Cohomology389
+        run: lake build +Cohomology389 +Local389
       - name: Audit the specialized declarations and their transitive axioms
         run: python3 formal_tauceti/replay.py
       - uses: actions/upload-artifact@v4

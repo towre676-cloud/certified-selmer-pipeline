@@ -13,3 +13,6 @@ rev = "59eeb892afd065d2c2235b764388c2ea2f47e00b"
 
 [[lean_lib]]
 name = "Cohomology389"
+
+[[lean_lib]]
+name = "Local389"

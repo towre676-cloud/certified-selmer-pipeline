@@ -150,6 +150,12 @@ and norm-kernel membership. `explicitClass_eq_chosen_of_even_away_dyadic`
 uses the new dyadic result: square norm and even valuations **away from the
 dyadic prime** suffice to obtain one of the four actual point classes.
 
+`DivisionSquareclasses389.lean` lifts `divisionAlgebraEquiv` to an equivalence
+of actual squareclass quotients, proves that the two squareclass norm maps
+commute, and proves that the division algebra's `x−T` value maps to `x−theta`.
+These are the arithmetic-side transport lemmas required by the cohomological
+comparison. They do not import Galois cohomology into this older environment.
+
 The separate [modern cohomological specialization](../formal_tauceti/README.md)
 uses a pinned external Tau Ceti snapshot. Its proof environment does not
 yet import these older arithmetic modules, so the two proof developments

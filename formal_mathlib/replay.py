@@ -33,7 +33,8 @@ def main():
                         ('UnitSquareclasses389','unit-squareclasses-build.log'),
                         ('GlobalKummer389','global-kummer-build.log'),
                         ('LocalConditions389','local-conditions-build.log'),
-                        ('KummerSquareclasses389','kummer-squareclasses-build.log')]:
+                        ('KummerSquareclasses389','kummer-squareclasses-build.log'),
+                        ('DivisionSquareclasses389','division-squareclasses-build.log')]:
         target=build_dir/f'{module}.olean'
         command(['lake','env','lean','-o',str(target),f'{module}.lean'],log)
     command(['lake','env','lean','CubicField389Tests.lean'],'cubic-tests.log')
@@ -45,7 +46,7 @@ def main():
     sources=['Curve389.lean','CubicField389.lean','CubicField389Tests.lean','Audit.lean',
              'ClassNumber389.lean','ClassNumber389Tests.lean','lakefile.toml','lake-manifest.json','lean-toolchain','replay.py',
              'UnitSquareclasses389.lean','UnitSquareclasses389Tests.lean','GlobalKummer389.lean',
-             'LocalConditions389.lean','KummerSquareclasses389.lean',
+             'LocalConditions389.lean','KummerSquareclasses389.lean','DivisionSquareclasses389.lean',
              '../lean/CertifiedSelmer/FullDescent389.lean']
     record={'status':'kernel_replay_passed','mathlib_revision':revision,
             'lean_version':subprocess.check_output(['lake','env','lean','--version'],cwd=ROOT,text=True).strip(),
@@ -64,6 +65,8 @@ def main():
             'dyadic_parity_from_square_norm_formalized':True,
             'padic_389_singular_residue_exclusion_formalized':True,
             'field_squareclass_norm_kernel_formalized':True,
+            'division_algebra_squareclass_transport_formalized':True,
+            'division_algebra_squareclass_norm_compatibility_formalized':True,
             'chosen_point_squareclasses_in_norm_kernel_formalized':True,
             'cohomological_comparison_formalized':False,
             'local_kummer_images_formalized':False,

@@ -30,3 +30,6 @@ name = "LocalConditions389"
 
 [[lean_lib]]
 name = "KummerSquareclasses389"
+
+[[lean_lib]]
+name = "DivisionSquareclasses389"

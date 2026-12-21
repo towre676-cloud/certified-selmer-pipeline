@@ -1,4 +1,6 @@
-import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.EtaleTwoDescent
+module
+
+public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.EtaleTwoDescent
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.FinCases
 
@@ -6,10 +8,12 @@ import Mathlib.Tactic.FinCases
 This project deliberately has a separate modern dependency pin. It does not yet
 import the older project's maximal-order, class-number or valuation proofs. -/
 
+public section
 noncomputable section
 namespace CertifiedSelmer.Cohomology389
 
 open WeierstrassCurve Polynomial
+open TauCeti
 open TauCeti.ContCohomology
 
 def original : WeierstrassCurve ℚ := ⟨0, 1, 1, -2, 0⟩
@@ -27,7 +31,7 @@ theorem discriminant_W : W.Δ = 1593344 := by
 instance : W.IsElliptic := ⟨by rw [discriminant_W]; norm_num⟩
 instance : W.toAffine.IsCharNeTwoNF := ⟨rfl, rfl⟩
 
-def hTwo : IsUnit ((2 : ℕ) : ℚ) := by norm_num
+theorem hTwo : IsUnit ((2 : ℕ) : ℚ) := by norm_num
 
 def pointP : W.toAffine.Point := .some (x := 0) (y := 4) (by
   norm_num [Affine.nonsingular_iff, Affine.equation_iff, W])

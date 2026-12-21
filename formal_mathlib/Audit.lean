@@ -1,4 +1,4 @@
-import KummerSquareclasses389
+import DivisionSquareclasses389
 #print axioms CertifiedSelmer.Mathlib389.divisionCubic_monic
 #print axioms CertifiedSelmer.Mathlib389.divisionCubic_no_rat_root
 #print axioms CertifiedSelmer.Mathlib389.affine_not_two_torsion
@@ -132,3 +132,10 @@ import KummerSquareclasses389
 #print axioms CertifiedSelmer.Mathlib389.CubicField.chosenPointClass_mem_norm_kernel
 #print axioms CertifiedSelmer.Mathlib389.CubicField.global_point_of_even_away_dyadic
 #print axioms CertifiedSelmer.Mathlib389.CubicField.explicitClass_eq_chosen_of_even_away_dyadic
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionSquares
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionSquareclassEquiv
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionSquareclassNorm
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionSquareclassNorm_commutes
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionSquareclass_mem_norm_kernel_iff
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionAlgebraEquiv_x_sub_root
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionSquareclass_x_sub_root

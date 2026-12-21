@@ -30,15 +30,17 @@ def main():
         if actual != expected:
             raise RuntimeError(f'unexpected {name} revision: {actual}')
     run(['lake', 'env', 'lean', 'Cohomology389.lean'], 'replay.log')
+    run(['lake', 'env', 'lean', 'Local389.lean'], 'local-389-replay.log')
     names = re.findall(r'^#print axioms (\S+)', (ROOT / 'Audit.lean').read_text(), re.M)
     axioms = run(['lake', 'env', 'lean', 'Audit.lean'], 'axioms.log')
     reports = check_axiom_log(axioms, names, allowed={'propext', 'Classical.choice', 'Quot.sound'})
-    sources = ['Cohomology389.lean', 'Audit.lean', 'lakefile.toml', 'lake-manifest.json',
+    sources = ['Cohomology389.lean', 'Local389.lean', 'Audit.lean', 'lakefile.toml', 'lake-manifest.json',
                'lean-toolchain', 'replay.py']
     receipt = {'status': 'kernel_replay_passed', 'pins': pins, 'declarations': reports,
                'lean_version': run(['lake', 'env', 'lean', '--version'], 'toolchain.log').strip(),
                'scaled_389a1_cohomological_kummer_comparison_formalized': True,
                'scaled_389a1_norm_kernel_comparison_formalized': True,
+               'full_local_389_unramifiedness_formalized': True,
                'old_project_squareclass_transport_formalized': False,
                'full_local_valuation_completeness_formalized': False,
                'selmer_upper_bound_formalized': False,

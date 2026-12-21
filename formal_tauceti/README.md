@@ -18,6 +18,14 @@ division étale algebra. The project also specializes equality of the range of
 `cohomologicalMap` with `normM.ker` and local membership for the four global
 point images over every extension field.
 
+`Local389.lean` constructs the rational place `(389)` in `𝓞 ℚ`, proves
+`v(2)=1` and `v(disc f)=exp(-1)` in the multiplicative valuation convention,
+and applies `WeierstrassCurve.Affine.range_μ_le_selmerGroupA_empty` to the
+scaled curve. Its target is unramifiedness of the entire local Kummer image,
+and therefore of the restriction of every global class satisfying the local
+389 Kummer condition. It includes local two-torsion and nonintegral coordinates
+through the generic theorem, rather than adding them as hypotheses.
+
 Pins: Lean `v4.38.0-rc1`, Mathlib
 `59eeb892afd065d2c2235b764388c2ea2f47e00b`, and Tau Ceti
 [`9417c6f053b8881b189573ee368b2d9a9610d05a`](https://github.com/TauCetiProject/TauCeti/tree/9417c6f053b8881b189573ee368b2d9a9610d05a)
@@ -31,8 +39,8 @@ maximal-order, class-number, unit-squareclass and dyadic-valuation proofs are
 **not imported across this version boundary**. The following still require
 formal integration: transport from its `Kˣ/Kˣ²` to `W.toAffine.M`, preservation
 of norm and local valuations under that transport, local parity at every odd
-prime including the full 389-adic factor argument and the local two-torsion
-case, and application of the Selmer–Sha exact sequence. There is no assertion
+prime and transport of the complete local 389 unramifiedness result into the
+older arithmetic project, and application of the Selmer–Sha exact sequence. There is no assertion
 of a completed Selmer upper bound, rank certification, or Sha vanishing here.
 
 Replay:
@@ -40,7 +48,7 @@ Replay:
 ```bash
 cd formal_tauceti
 lake exe cache get
-LAKE_ARTIFACT_CACHE=true lake build +Cohomology389
+LAKE_ARTIFACT_CACHE=true lake build +Cohomology389 +Local389
 python3 replay.py
 ```
 

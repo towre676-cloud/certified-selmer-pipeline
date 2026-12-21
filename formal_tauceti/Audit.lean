@@ -1,4 +1,4 @@
-import Cohomology389
+import Local389
 #print axioms CertifiedSelmer.Cohomology389.original
 #print axioms CertifiedSelmer.Cohomology389.W
 #print axioms CertifiedSelmer.Cohomology389.scale
@@ -16,3 +16,10 @@ import Cohomology389
 #print axioms CertifiedSelmer.Cohomology389.range_cohomologicalMap_eq_norm_kernel
 #print axioms CertifiedSelmer.Cohomology389.chosenExplicit_mem_norm_kernel
 #print axioms CertifiedSelmer.Cohomology389.cohomologicalMap_mem_range_iff
+#print axioms CertifiedSelmer.Cohomology389.rationalPlace389
+#print axioms CertifiedSelmer.Cohomology389.rationalPlace389_valuation_prime
+#print axioms CertifiedSelmer.Cohomology389.rationalPlace389_valuation_two
+#print axioms CertifiedSelmer.Cohomology389.rationalPlace389_valuation_discriminant
+#print axioms CertifiedSelmer.Cohomology389.divisionCubic_discriminant
+#print axioms CertifiedSelmer.Cohomology389.range_mu_at_389_unramified
+#print axioms CertifiedSelmer.Cohomology389.local_condition_at_389_unramified
