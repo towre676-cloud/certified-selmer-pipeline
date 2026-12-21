@@ -39,11 +39,13 @@ def rationalPlace389 : HeightOneSpectrum (𝓞 ℚ) where
   ne_bot := by
     intro h
     exact prime389.ne_zero (Ideal.span_singleton_eq_bot.mp h)
- theorem rationalPlace389_valuation_prime : rationalPlace389.valuation ℚ (389 : ℚ) = ((Multiplicative.ofAdd (-1 : ℤ) : Multiplicative ℤ) : WithZero (Multiplicative ℤ)) := by
+theorem rationalPlace389_valuation_prime :
+    rationalPlace389.valuation ℚ (389 : ℚ) =
+      ((Multiplicative.ofAdd (-1 : ℤ) : Multiplicative ℤ) : WithZero (Multiplicative ℤ)) := by
   have hc : (389 : ℚ) = algebraMap (𝓞 ℚ) ℚ 389 := by rw [map_ofNat]
   rw [hc, rationalPlace389.valuation_of_algebraMap]
   exact rationalPlace389.intValuation_singleton prime389.ne_zero rfl
- theorem rationalPlace389_valuation_two : rationalPlace389.valuation ℚ (2 : ℚ) = 1 := by
+theorem rationalPlace389_valuation_two : rationalPlace389.valuation ℚ (2 : ℚ) = 1 := by
   have hc : (2 : ℚ) = algebraMap (𝓞 ℚ) ℚ 2 := by rw [map_ofNat]
   rw [hc, rationalPlace389.valuation_of_algebraMap]
   apply le_antisymm (rationalPlace389.intValuation_le_one 2)
@@ -55,8 +57,11 @@ def rationalPlace389 : HeightOneSpectrum (𝓞 ℚ) where
   have hd := map_dvd Rat.ringOfIntegersEquiv hm
   rw [map_ofNat, map_ofNat] at hd
   norm_num at hd
- theorem rationalPlace389_valuation_discriminant : rationalPlace389.valuation ℚ (99584 : ℚ) = ((Multiplicative.ofAdd (-1 : ℤ) : Multiplicative ℤ) : WithZero (Multiplicative ℤ)) := by
-  rw [show (99584 : ℚ) = 2 ^ 8 * 389 by norm_num, map_mul, map_pow, rationalPlace389_valuation_two, rationalPlace389_valuation_prime, one_pow, one_mul]
+theorem rationalPlace389_valuation_discriminant :
+    rationalPlace389.valuation ℚ (99584 : ℚ) =
+      ((Multiplicative.ofAdd (-1 : ℤ) : Multiplicative ℤ) : WithZero (Multiplicative ℤ)) := by
+  rw [show (99584 : ℚ) = 2 ^ 8 * 389 by norm_num, map_mul, map_pow,
+    rationalPlace389_valuation_two, rationalPlace389_valuation_prime, one_pow, one_mul]
 
 local notation "Q389" => HeightOneSpectrum.adicCompletion ℚ rationalPlace389
 local notation "O389" => HeightOneSpectrum.adicCompletionIntegers ℚ rationalPlace389

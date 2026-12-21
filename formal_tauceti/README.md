@@ -35,6 +35,13 @@ The local-image theorem and semilocal comparison put every Selmer class in
 definitions specialize the genuine cohomological–explicit equivalence,
 including the family of all finite completions together with the real place.
 
+`ShaEndgame389.lean` uses the actual cohomological `shafarevichTateGroup`,
+`selmerShaMap_surjective` and `exact_kummerSelmerMap_selmerShaMap`. It proves
+the **conditional** endgame: surjectivity of `W.kummerSelmerMap` implies
+`Sha[2]=0`, then every element killed by a power of two vanishes. Surjectivity
+is an explicit outstanding hypothesis, not a proved fact about this pipeline.
+This implication needs no finiteness assumption on the whole Sha group.
+
 Pins: Lean `v4.38.0-rc1`, Mathlib
 `59eeb892afd065d2c2235b764388c2ea2f47e00b`, and Tau Ceti
 [`9417c6f053b8881b189573ee368b2d9a9610d05a`](https://github.com/TauCetiProject/TauCeti/tree/9417c6f053b8881b189573ee368b2d9a9610d05a)
@@ -57,7 +64,7 @@ Replay:
 ```bash
 cd formal_tauceti
 lake exe cache get
-LAKE_ARTIFACT_CACHE=true lake build +Cohomology389 +Local389
+LAKE_ARTIFACT_CACHE=true lake build +Cohomology389 +Local389 +ShaEndgame389
 python3 replay.py
 ```
 

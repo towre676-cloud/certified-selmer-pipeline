@@ -1,4 +1,4 @@
-import Local389
+import ShaEndgame389
 #print axioms CertifiedSelmer.Cohomology389.original
 #print axioms CertifiedSelmer.Cohomology389.W
 #print axioms CertifiedSelmer.Cohomology389.scale
@@ -28,3 +28,5 @@ import Local389
 #print axioms CertifiedSelmer.Cohomology389.range_mu_at_389_unramified
 #print axioms CertifiedSelmer.Cohomology389.local_condition_at_389_unramified
 #print axioms CertifiedSelmer.Cohomology389.rationalSelmerComparison
+#print axioms CertifiedSelmer.Cohomology389.sha_two_subsingleton_of_kummer_surjective
+#print axioms CertifiedSelmer.Cohomology389.sha_two_power_eq_zero_of_kummer_surjective

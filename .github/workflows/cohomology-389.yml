@@ -23,6 +23,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/cache/restore@v4
+        id: proof-cache
+        with:
+          path: formal_tauceti/.lake
+          key: cohomology389-v1-${{ runner.os }}-${{ hashFiles('formal_tauceti/lean-toolchain', 'formal_tauceti/lake-manifest.json') }}
       - name: Fetch pinned Mathlib cache
         working-directory: formal_tauceti
         run: lake exe cache get
@@ -30,7 +35,12 @@ jobs:
         working-directory: formal_tauceti
         env:
           LAKE_ARTIFACT_CACHE: 'true'
-        run: lake build +Cohomology389 +Local389
+        run: lake build +Cohomology389 +Local389 +ShaEndgame389
+      - uses: actions/cache/save@v4
+        if: always() && steps.proof-cache.outputs.cache-hit != 'true'
+        with:
+          path: formal_tauceti/.lake
+          key: ${{ steps.proof-cache.outputs.cache-primary-key }}
       - name: Audit the specialized declarations and their transitive axioms
         run: python3 formal_tauceti/replay.py
       - uses: actions/upload-artifact@v4

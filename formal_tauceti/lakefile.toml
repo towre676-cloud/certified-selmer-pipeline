@@ -16,3 +16,6 @@ name = "Cohomology389"
 
 [[lean_lib]]
 name = "Local389"
+
+[[lean_lib]]
+name = "ShaEndgame389"

@@ -16,6 +16,7 @@ open WeierstrassCurve Polynomial
 open TauCeti
 open TauCeti.ContCohomology
 open scoped Classical
+local instance : DecidableEq ℚ := Classical.decEq ℚ
 
 def original : WeierstrassCurve ℚ := ⟨0, 1, 1, -2, 0⟩
 def W : WeierstrassCurve ℚ := ⟨0, 4, 0, -32, 16⟩
