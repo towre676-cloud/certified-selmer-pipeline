@@ -9,20 +9,20 @@ noncomputable section
 namespace CertifiedSelmer.Mathlib389.CubicField
 
 open WeierstrassCurve
-open scoped NumberField
+open scoped NumberField nonZeroDivisors
 
-def pointP : E.toAffine.Point := .some 0 0 (by
+def pointP : E.toAffine.Point := .some (x := 0) (y := 0) (by
   norm_num [Affine.nonsingular_iff, Affine.equation_iff, E])
 
-def pointQ : E.toAffine.Point := .some 1 0 (by
+def pointQ : E.toAffine.Point := .some (x := 1) (y := 0) (by
   norm_num [Affine.nonsingular_iff, Affine.equation_iff, E])
 
-def pointR : E.toAffine.Point := .some (-2) (-1) (by
+def pointR : E.toAffine.Point := .some (x := -2) (y := -1) (by
   norm_num [Affine.nonsingular_iff, Affine.equation_iff, E])
 
 def descentValue : E.toAffine.Point → K
   | .zero => 1
-  | .some x _ _ => algebraMap ℚ K (4 * x) - theta
+  | @Affine.Point.some _ _ _ x _ _ => algebraMap ℚ K (4 * x) - theta
 
 def descentPoint (i : Fin 4) : E.toAffine.Point := ![0, pointP, pointQ, pointR] i
 
@@ -67,7 +67,8 @@ theorem descentValue_chosen_ne_zero (i : Fin 4) : descentValue (descentPoint i) 
     rw [h] at hc
     norm_num [encode, FullDescent389.one] at hc
   fin_cases i
-  · exact one_ne_zero
+  · change (1 : K) ≠ 0
+    exact one_ne_zero
   · change descentValue pointP ≠ 0
     rwa [descentValue_P]
   · change descentValue pointQ ≠ 0
@@ -95,6 +96,7 @@ theorem representative_has_global_point (i : Fin 4) :
       _ = (beta - 3) ^ 4 * (descentUnitQ : K) := by ring
       _ = _ := descentUnitQ_normalizes
   · obtain ⟨z, hz⟩ := (lift_cover FullDescent389.cover_product).2
+    norm_num only [Int.cast_neg, Int.cast_ofNat] at hz
     have hv : (-8 : K) - theta = descentValue pointR := by
       norm_num [descentValue, pointR]
     rw [hv] at hz
@@ -126,7 +128,9 @@ theorem global_point_of_even_valuations {a : K} (ha : a ≠ 0)
   change a = (descentRepresentative i : K) * b ^ 2 at hab
   rw [hab, div_pow]
   calc
-    _ = (descentRepresentative i : K) * c ^ 2 := by field_simp [hb] <;> ring
+    _ = (descentRepresentative i : K) * c ^ 2 := by
+      rw [← mul_div_assoc, div_eq_iff (pow_ne_zero _ hb)]
+      ring
     _ = _ := hcover
 
 end CertifiedSelmer.Mathlib389.CubicField
