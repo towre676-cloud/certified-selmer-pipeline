@@ -3,9 +3,12 @@ module
 public import Cohomology389
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.SemilocalComparison
 import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.NormNum.Prime
 
 @[expose] public section
 noncomputable section
+attribute [-instance] DivisionRing.toRatAlgebra
+local instance : Algebra ℚ ℝ := DivisionRing.toRatAlgebra
 open scoped NumberField
 open scoped Classical
 open IsDedekindDomain
@@ -29,7 +32,7 @@ def rationalSelmerComparison
     (tauReal : SeparableClosure ℚ →ₐ[ℚ] SeparableClosure ℝ) :=
   selmerComparison (fun _ : Unit ↦ ℝ) tauV (fun _ ↦ tauReal)
 
-private theorem prime389 : Prime (389 : 𝓞 ℚ) := by
+theorem prime389 : Prime (389 : 𝓞 ℚ) := by
   apply (MulEquiv.prime_iff Rat.ringOfIntegersEquiv).mp
   rw [map_ofNat]
   exact Nat.prime_iff_prime_int.mp (by norm_num)
@@ -40,8 +43,7 @@ def rationalPlace389 : HeightOneSpectrum (𝓞 ℚ) where
     intro h
     exact prime389.ne_zero (Ideal.span_singleton_eq_bot.mp h)
 theorem rationalPlace389_valuation_prime :
-    rationalPlace389.valuation ℚ (389 : ℚ) =
-      ((Multiplicative.ofAdd (-1 : ℤ) : Multiplicative ℤ) : WithZero (Multiplicative ℤ)) := by
+    rationalPlace389.valuation ℚ (389 : ℚ) = WithZero.exp (-1 : ℤ) := by
   have hc : (389 : ℚ) = algebraMap (𝓞 ℚ) ℚ 389 := by rw [map_ofNat]
   rw [hc, rationalPlace389.valuation_of_algebraMap]
   exact rationalPlace389.intValuation_singleton prime389.ne_zero rfl
@@ -58,8 +60,7 @@ theorem rationalPlace389_valuation_two : rationalPlace389.valuation ℚ (2 : ℚ
   rw [map_ofNat, map_ofNat] at hd
   norm_num at hd
 theorem rationalPlace389_valuation_discriminant :
-    rationalPlace389.valuation ℚ (99584 : ℚ) =
-      ((Multiplicative.ofAdd (-1 : ℤ) : Multiplicative ℤ) : WithZero (Multiplicative ℤ)) := by
+    rationalPlace389.valuation ℚ (99584 : ℚ) = WithZero.exp (-1 : ℤ) := by
   rw [show (99584 : ℚ) = 2 ^ 8 * 389 by norm_num, map_mul, map_pow,
     rationalPlace389_valuation_two, rationalPlace389_valuation_prime, one_pow, one_mul]
 
@@ -72,7 +73,7 @@ theorem divisionCubic_discriminant : W.toAffine.f.discr = 99584 := by
 
 private theorem valuation_integral (v : HeightOneSpectrum (𝓞 ℚ)) (n : ℤ) :
     v.valuation ℚ (n : ℚ) ≤ 1 := by
-  have h := v.valuation_le_one (n : 𝓞 ℚ)
+  have h := v.valuation_le_one (K := ℚ) (n : 𝓞 ℚ)
   simpa only [map_intCast] using h
 
 private theorem valuation_one_of_not_mem (v : HeightOneSpectrum (𝓞 ℚ)) (n : ℤ)
@@ -92,8 +93,7 @@ private theorem valuation_389_lower_bound (v : HeightOneSpectrum (𝓞 ℚ)) :
   · have hv := valuation_one_of_not_mem v 389 hm
     norm_num only [Int.cast_ofNat] at hv
     rw [hv]
-    exact WithZero.coe_le_coe.mpr (show (Multiplicative.ofAdd (-1 : ℤ) : Multiplicative ℤ) ≤ 1
-      from by decide)
+    exact WithZero.exp_le_one_iff.mpr (by decide)
 
 def dyadicPlaces : Set (HeightOneSpectrum (𝓞 ℚ)) := {v | (2 : 𝓞 ℚ) ∈ v.asIdeal}
 
@@ -101,8 +101,8 @@ def dyadicPlaces : Set (HeightOneSpectrum (𝓞 ℚ)) := {v | (2 : 𝓞 ℚ) ∈
 theorem range_mu_at_odd_place_unramified (v : HeightOneSpectrum (𝓞 ℚ))
     (hv : (2 : 𝓞 ℚ) ∉ v.asIdeal) :
     (WeierstrassCurve.Affine.μ (W :=
-      (W.baseChange (v.adicCompletion ℚ)).toAffine)).range ≤
-      (W.baseChange (v.adicCompletion ℚ)).toAffine.selmerGroupA
+      (W.toAffine.baseChange (v.adicCompletion ℚ)).toAffine)).range ≤
+      (W.toAffine.baseChange (v.adicCompletion ℚ)).toAffine.selmerGroupA
         (v.adicCompletionIntegers ℚ) ∅ := by
   apply W.toAffine.range_μ_le_selmerGroupA_empty (v := v)
   · exact valuation_integral v 4
@@ -128,8 +128,8 @@ theorem selmer_class_unramified_outside_two {ι : Type*} (Loc : ι → Type*)
 /-- The entire local Kummer image at 389 is unramified, including nonintegral
 coordinates and local two-torsion. This uses the general semilocal theorem. -/
 theorem range_mu_at_389_unramified :
-    (WeierstrassCurve.Affine.μ (W := (W.baseChange Q389).toAffine)).range ≤
-      (W.baseChange Q389).toAffine.selmerGroupA O389 ∅ := by
+    (WeierstrassCurve.Affine.μ (W := (W.toAffine.baseChange Q389).toAffine)).range ≤
+      (W.toAffine.baseChange Q389).toAffine.selmerGroupA O389 ∅ := by
   apply W.toAffine.range_μ_le_selmerGroupA_empty (v := rationalPlace389)
   · exact valuation_integral rationalPlace389 4
   · exact valuation_integral rationalPlace389 (-32)
@@ -140,7 +140,8 @@ theorem range_mu_at_389_unramified :
 there to an unramified class. This is not limited to the four known points. -/
 theorem local_condition_at_389_unramified {m : W.toAffine.M}
     (hm : m ∈ W.toAffine.localCondition Q389) :
-    W.toAffine.localRes Q389 m ∈ (W.baseChange Q389).toAffine.selmerGroupA O389 ∅ :=
+    W.toAffine.localRes Q389 m ∈ (W.toAffine.baseChange Q389).toAffine.selmerGroupA O389 ∅ :=
   range_mu_at_389_unramified ((W.toAffine.mem_localCondition_iff Q389).mp hm)
 
 end CertifiedSelmer.Cohomology389
+end

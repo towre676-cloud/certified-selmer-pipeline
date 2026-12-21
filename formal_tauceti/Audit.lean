@@ -30,3 +30,4 @@ import ShaEndgame389
 #print axioms CertifiedSelmer.Cohomology389.rationalSelmerComparison
 #print axioms CertifiedSelmer.Cohomology389.sha_two_subsingleton_of_kummer_surjective
 #print axioms CertifiedSelmer.Cohomology389.sha_two_power_eq_zero_of_kummer_surjective
+#print axioms CertifiedSelmer.Cohomology389.prime389

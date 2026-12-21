@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 .lake/
 lean/build/
+audit/mathlib389/*-build.log
+audit/mathlib389/*-tests.log

@@ -8,6 +8,7 @@ it is not asserted by this module. No finiteness hypothesis on Sha is used. -/
 
 @[expose] public section
 noncomputable section
+attribute [-instance] DivisionRing.toRatAlgebra
 namespace CertifiedSelmer.Cohomology389
 
 variable {ι : Type*} {L : ι → Type*} [∀ i, Field (L i)] [∀ i, Algebra ℚ (L i)]
@@ -40,3 +41,4 @@ theorem sha_two_power_eq_zero_of_kummer_surjective
     simpa only [pow_succ, mul_nsmul] using hx
 
 end CertifiedSelmer.Cohomology389
+end
