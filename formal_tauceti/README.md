@@ -53,11 +53,13 @@ the exact revisions and audits every named specialized declaration against
 The old `formal_mathlib` project stays pinned to Lean 4.20.0. Its cubic-field,
 maximal-order, class-number, unit-squareclass and dyadic-valuation proofs are
 **not imported across this version boundary**. The following still require
-formal integration: transport from its `Kˣ/Kˣ²` to `W.toAffine.M`, preservation
-of norm and local valuations under that transport, local parity at every odd
-prime and transport of the complete local 389 unramifiedness result into the
-older arithmetic project, and application of the Selmer–Sha exact sequence. There is no assertion
-of a completed Selmer upper bound, rank certification, or Sha vanishing here.
+formal integration: bringing its arithmetic proofs into the same kernel version,
+identifying its normalized ideal counts with the field-factor valuations in
+`selmerGroupA`, and applying the four-class reduction to prove global Kummer
+surjectivity. The arithmetic-side squareclass transport already preserves norms
+and `x−T` values; the modern side already supplies unramifiedness at every odd
+place and the conditional Sha endgame. There is no assertion of a completed
+Selmer upper bound, rank certification, or unconditional Sha vanishing here.
 
 Replay:
 

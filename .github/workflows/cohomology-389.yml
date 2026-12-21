@@ -29,6 +29,8 @@ jobs:
           path: formal_tauceti/.lake
           key: cohomology389-v1-${{ runner.os }}-${{ hashFiles('formal_tauceti/lean-toolchain', 'formal_tauceti/lake-manifest.json') }}
       - name: Fetch pinned Mathlib cache
+        id: mathlib-cache
+        if: steps.proof-cache.outputs.cache-hit != 'true'
         working-directory: formal_tauceti
         run: lake exe cache get
       - name: Build the comparison using the trusted Tau Ceti artifact channel
@@ -37,7 +39,7 @@ jobs:
           LAKE_ARTIFACT_CACHE: 'true'
         run: lake build +Cohomology389 +Local389 +ShaEndgame389
       - uses: actions/cache/save@v4
-        if: always() && steps.proof-cache.outputs.cache-hit != 'true'
+        if: always() && steps.proof-cache.outputs.cache-hit != 'true' && steps.mathlib-cache.outcome == 'success'
         with:
           path: formal_tauceti/.lake
           key: ${{ steps.proof-cache.outputs.cache-primary-key }}
