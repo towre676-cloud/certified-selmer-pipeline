@@ -24,3 +24,12 @@ name = "UnitSquareclasses389"
 
 [[lean_lib]]
 name = "GlobalKummer389"
+
+[[lean_lib]]
+name = "LocalConditions389"
+
+[[lean_lib]]
+name = "KummerSquareclasses389"
+
+[[lean_lib]]
+name = "DivisionSquareclasses389"

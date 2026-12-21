@@ -46,6 +46,10 @@ jobs:
           Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
           Mathlib.Algebra.Module.ZMod
           Mathlib.RingTheory.DedekindDomain.Factorization
+          Mathlib.NumberTheory.Padics.PadicNorm
+          Mathlib.RingTheory.FractionalIdeal.Norm
+          Mathlib.FieldTheory.Finite.Basic
+          Mathlib.NumberTheory.Padics.PadicIntegers
       - name: Replay curve and cubic field theorems, regression tests and axiom audit
         run: python3 formal_mathlib/replay.py
       - uses: actions/upload-artifact@v4

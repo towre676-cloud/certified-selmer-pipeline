@@ -96,7 +96,9 @@ lake exe cache get \
   Mathlib.Tactic.FunProp \
   Mathlib.NumberTheory.NumberField.Units.DirichletTheorem \
   Mathlib.Algebra.Module.ZMod \
-  Mathlib.RingTheory.DedekindDomain.Factorization
+  Mathlib.RingTheory.DedekindDomain.Factorization \
+  Mathlib.NumberTheory.Padics.PadicNorm Mathlib.RingTheory.FractionalIdeal.Norm \
+  Mathlib.FieldTheory.Finite.Basic Mathlib.NumberTheory.Padics.PadicIntegers
 python3 replay.py
 ```
 
@@ -122,3 +124,41 @@ representatives for every eligible field element. The local-field squareclass an
 supply those hypotheses for Selmer classes. The Kummer and Selmer objects
 and exactness needed for the rank and 2-primary Tate–Shafarevich conclusions
 remain open in Lean.
+
+## Local specialization and actual field squareclasses
+
+`LocalConditions389.lean` proves the exact identity
+`count K dyadicPlace (spanSingleton a) = padicValRat 2 (Algebra.norm ℚ a)`
+for every nonzero `a : K`. The unique dyadic ideal has absolute norm 2;
+all other height-one prime ideals have odd norm. Applying the rational
+2-adic norm to fractional-ideal factorization establishes the identity,
+including denominators. A square field norm therefore supplies dyadic parity
+without an additional local hypothesis.
+
+At 389 the module proves the exact division-polynomial factorization
+`(T+62)(T−29)²` in `ZMod 389`, the singular-lift expansion, and exclusion of
+`389 ∣ X−29` for every actual point `(X,Y)` on the scaled equation over
+`PadicInt 389`. This discharges the singular integral branch. It is not yet
+the complete statement that every local Kummer class has even valuations at
+both primes over 389; the nonsingular branch, nonintegral coordinates, local
+two-torsion and completion-to-global-ideal transport remain to be connected.
+
+`KummerSquareclasses389.lean` defines the actual quotient `Kˣ/Kˣ²`, its
+norm map to `ℚˣ/ℚˣ²`, and the four classes of the actual rational point
+values. It proves equality with the previously checked unit representatives
+and norm-kernel membership. `explicitClass_eq_chosen_of_even_away_dyadic`
+uses the new dyadic result: square norm and even valuations **away from the
+dyadic prime** suffice to obtain one of the four actual point classes.
+
+`DivisionSquareclasses389.lean` lifts `divisionAlgebraEquiv` to an equivalence
+of actual squareclass quotients, proves that the two squareclass norm maps
+commute, and proves that the division algebra's `x−T` value maps to `x−theta`.
+These are the arithmetic-side transport lemmas required by the cohomological
+comparison. They do not import Galois cohomology into this older environment.
+
+The separate [modern cohomological specialization](../formal_tauceti/README.md)
+uses a pinned external Tau Ceti snapshot. Its proof environment does not
+yet import these older arithmetic modules, so the two proof developments
+must not be presented as one completed kernel-checked Selmer/Sha theorem.
+
+The arithmetic interface `explicitClass_eq_chosen_of_norm_kernel` consumes norm-kernel membership directly. The theorem `fieldSquareclassNorm_eq_one_iff` extracts the square-norm witness from the quotient condition; no separate square-norm assumption has to be supplied by a Selmer caller.

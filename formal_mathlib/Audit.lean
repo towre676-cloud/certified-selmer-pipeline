@@ -1,4 +1,4 @@
-import GlobalKummer389
+import DivisionSquareclasses389
 #print axioms CertifiedSelmer.Mathlib389.divisionCubic_monic
 #print axioms CertifiedSelmer.Mathlib389.divisionCubic_no_rat_root
 #print axioms CertifiedSelmer.Mathlib389.affine_not_two_torsion
@@ -109,3 +109,35 @@ import GlobalKummer389
 #print axioms CertifiedSelmer.Mathlib389.CubicField.descentValue_chosen_ne_zero
 #print axioms CertifiedSelmer.Mathlib389.CubicField.representative_has_global_point
 #print axioms CertifiedSelmer.Mathlib389.CubicField.global_point_of_even_valuations
+#print axioms CertifiedSelmer.Mathlib389.CubicField.dyadicPlace
+#print axioms CertifiedSelmer.Mathlib389.CubicField.dyadicPlace_absNorm
+#print axioms CertifiedSelmer.Mathlib389.CubicField.dyadicPlace_unique
+#print axioms CertifiedSelmer.Mathlib389.CubicField.odd_absNorm_of_ne_dyadic
+#print axioms CertifiedSelmer.Mathlib389.CubicField.idealTwoNorm_eq
+#print axioms CertifiedSelmer.Mathlib389.CubicField.dyadic_count_eq_norm_valuation
+#print axioms CertifiedSelmer.Mathlib389.CubicField.dyadic_even_of_square_norm
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionCubic_mod389
+#print axioms CertifiedSelmer.Mathlib389.CubicField.singular_lift_identity
+#print axioms CertifiedSelmer.Mathlib389.CubicField.no_point_at_singular_residue_of_prime
+#print axioms CertifiedSelmer.Mathlib389.CubicField.no_integral_point_at_singular_residue
+#print axioms CertifiedSelmer.Mathlib389.CubicField.no_padic_point_at_singular_residue
+#print axioms CertifiedSelmer.Mathlib389.CubicField.fieldSquares
+#print axioms CertifiedSelmer.Mathlib389.CubicField.explicitClass
+#print axioms CertifiedSelmer.Mathlib389.CubicField.rationalSquares
+#print axioms CertifiedSelmer.Mathlib389.CubicField.fieldSquareclassNorm
+#print axioms CertifiedSelmer.Mathlib389.CubicField.fieldSquareclassNorm_eq_one
+#print axioms CertifiedSelmer.Mathlib389.CubicField.explicitClass_eq_of_mul_square
+#print axioms CertifiedSelmer.Mathlib389.CubicField.chosenPointClass
+#print axioms CertifiedSelmer.Mathlib389.CubicField.chosenPointClass_eq_representative
+#print axioms CertifiedSelmer.Mathlib389.CubicField.chosenPointClass_mem_norm_kernel
+#print axioms CertifiedSelmer.Mathlib389.CubicField.global_point_of_even_away_dyadic
+#print axioms CertifiedSelmer.Mathlib389.CubicField.explicitClass_eq_chosen_of_even_away_dyadic
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionSquares
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionSquareclassEquiv
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionSquareclassNorm
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionSquareclassNorm_commutes
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionSquareclass_mem_norm_kernel_iff
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionAlgebraEquiv_x_sub_root
+#print axioms CertifiedSelmer.Mathlib389.CubicField.divisionSquareclass_x_sub_root
+#print axioms CertifiedSelmer.Mathlib389.CubicField.fieldSquareclassNorm_eq_one_iff
+#print axioms CertifiedSelmer.Mathlib389.CubicField.explicitClass_eq_chosen_of_norm_kernel

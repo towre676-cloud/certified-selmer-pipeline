@@ -1,0 +1,21 @@
+name = "certified_selmer_cohomology"
+version = "0.1.0"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "9417c6f053b8881b189573ee368b2d9a9610d05a"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "59eeb892afd065d2c2235b764388c2ea2f47e00b"
+
+[[lean_lib]]
+name = "Cohomology389"
+
+[[lean_lib]]
+name = "Local389"
+
+[[lean_lib]]
+name = "ShaEndgame389"
