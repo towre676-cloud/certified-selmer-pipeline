@@ -15,7 +15,9 @@ from audit_lean import check_axiom_log
 def command(args, log):
     result=subprocess.run(args,cwd=ROOT,text=True,capture_output=True)
     (OUTPUT/log).write_text(result.stdout+result.stderr)
-    if result.returncode:raise RuntimeError(f'{log} failed; see audit/mathlib389/{log}')
+    if result.returncode:
+        print(result.stdout+result.stderr, flush=True)
+        raise RuntimeError(f'{log} failed; see audit/mathlib389/{log}')
     return result.stdout+result.stderr
 
 def main():
@@ -28,7 +30,8 @@ def main():
     build_dir.mkdir(parents=True,exist_ok=True)
     for module, log in [('Curve389','build.log'), ('CubicField389','cubic-build.log'),
                         ('ClassNumber389','class-number-build.log'),
-                        ('UnitSquareclasses389','unit-squareclasses-build.log')]:
+                        ('UnitSquareclasses389','unit-squareclasses-build.log'),
+                        ('GlobalKummer389','global-kummer-build.log')]:
         target=build_dir/f'{module}.olean'
         command(['lake','env','lean','-o',str(target),f'{module}.lean'],log)
     command(['lake','env','lean','CubicField389Tests.lean'],'cubic-tests.log')
@@ -39,7 +42,7 @@ def main():
     reports=check_axiom_log(axioms,names, allowed={'propext','Classical.choice','Quot.sound'})
     sources=['Curve389.lean','CubicField389.lean','CubicField389Tests.lean','Audit.lean',
              'ClassNumber389.lean','ClassNumber389Tests.lean','lakefile.toml','lake-manifest.json','lean-toolchain','replay.py',
-             'UnitSquareclasses389.lean','UnitSquareclasses389Tests.lean',
+             'UnitSquareclasses389.lean','UnitSquareclasses389Tests.lean','GlobalKummer389.lean',
              '../lean/CertifiedSelmer/FullDescent389.lean']
     record={'status':'kernel_replay_passed','mathlib_revision':revision,
             'lean_version':subprocess.check_output(['lake','env','lean','--version'],cwd=ROOT,text=True).strip(),
@@ -52,6 +55,8 @@ def main():
             'cubic_unit_squareclasses_formalized':True,
             'even_valuations_to_unit_squareclass_formalized':True,
             'four_global_descent_representatives_formalized':True,
+            'four_candidate_global_points_formalized':True,
+            'even_valuations_square_norm_to_global_point_formalized':True,
             'local_kummer_images_formalized':False,
             'selmer_exactness_formalized':False,
             'Sha_theorem_formalized':False,'rank_theorem_formalized':False,

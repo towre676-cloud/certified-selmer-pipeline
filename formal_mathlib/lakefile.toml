@@ -21,3 +21,6 @@ name = "ClassNumber389"
 
 [[lean_lib]]
 name = "UnitSquareclasses389"
+
+[[lean_lib]]
+name = "GlobalKummer389"
