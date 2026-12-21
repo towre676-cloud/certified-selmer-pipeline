@@ -1,0 +1,18 @@
+import Cohomology389
+#print axioms CertifiedSelmer.Cohomology389.original
+#print axioms CertifiedSelmer.Cohomology389.W
+#print axioms CertifiedSelmer.Cohomology389.scale
+#print axioms CertifiedSelmer.Cohomology389.scale_original
+#print axioms CertifiedSelmer.Cohomology389.discriminant_W
+#print axioms CertifiedSelmer.Cohomology389.hTwo
+#print axioms CertifiedSelmer.Cohomology389.pointP
+#print axioms CertifiedSelmer.Cohomology389.pointQ
+#print axioms CertifiedSelmer.Cohomology389.pointR
+#print axioms CertifiedSelmer.Cohomology389.chosen
+#print axioms CertifiedSelmer.Cohomology389.chosenExplicit
+#print axioms CertifiedSelmer.Cohomology389.chosenExplicit_coordinates
+#print axioms CertifiedSelmer.Cohomology389.chosen_cohomological_kummer_comparison
+#print axioms CertifiedSelmer.Cohomology389.chosenExplicit_local
+#print axioms CertifiedSelmer.Cohomology389.range_cohomologicalMap_eq_norm_kernel
+#print axioms CertifiedSelmer.Cohomology389.chosenExplicit_mem_norm_kernel
+#print axioms CertifiedSelmer.Cohomology389.cohomologicalMap_mem_range_iff

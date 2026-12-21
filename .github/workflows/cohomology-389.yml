@@ -1,0 +1,40 @@
+name: Pinned external cohomological comparison for 389a1
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  cohomological-comparison:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reclaim runner space for the separate modern proof environment
+        run: sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal_tauceti
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'false'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch pinned Mathlib cache
+        working-directory: formal_tauceti
+        run: lake exe cache get
+      - name: Build the comparison using the trusted Tau Ceti artifact channel
+        working-directory: formal_tauceti
+        env:
+          LAKE_ARTIFACT_CACHE: 'true'
+        run: lake build +Cohomology389
+      - name: Audit the specialized declarations and their transitive axioms
+        run: python3 formal_tauceti/replay.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cohomology389-audit-not-full-Selmer-proof
+          path: audit/cohomology389/
