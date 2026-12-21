@@ -1,10 +1,13 @@
 {
   "Sha_theorem_formalized": false,
   "actual_rational_curve_two_primary_torsion_formalized": true,
+  "chosen_point_squareclasses_in_norm_kernel_formalized": true,
+  "cohomological_comparison_formalized": false,
   "cubic_class_number_one_formalized": true,
   "cubic_field_discriminant_formalized": true,
   "cubic_number_field_bridge_formalized": true,
   "cubic_power_order_maximal_formalized": true,
+  "cubic_unit_squareclasses_formalized": true,
   "declarations": {
     "CertifiedSelmer.Mathlib389.CubicField.absNorm_betaInteger_sub_one": [
       "Classical.choice",
@@ -41,7 +44,122 @@
       "Quot.sound",
       "propext"
     ],
+    "CertifiedSelmer.Mathlib389.CubicField.beta_sub_three_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.chosenPointClass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.chosenPointClass_eq_representative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.chosenPointClass_mem_norm_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.classP": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.classP_mul_classQ_ne_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.classP_ne_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.classQ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.classQ_ne_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "CertifiedSelmer.Mathlib389.CubicField.class_number": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.coe_descentUnitP": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.coe_descentUnitQ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.coe_unitNorm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.descentUnitP": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.descentUnitP_nonsquare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.descentUnitP_normalizes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.descentUnitProduct_nonsquare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.descentUnitQ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.descentUnitQ_nonsquare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.descentUnitQ_normalizes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.descentValue_P": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.descentValue_Q": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.descentValue_R": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.descentValue_chosen_ne_zero": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -52,6 +170,11 @@
       "propext"
     ],
     "CertifiedSelmer.Mathlib389.CubicField.divisionAlgebraEquiv_root": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.divisionAlgebraEquiv_x_sub_root": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -71,7 +194,67 @@
       "Quot.sound",
       "propext"
     ],
+    "CertifiedSelmer.Mathlib389.CubicField.divisionCubic_mod389": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.divisionSquareclassEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.divisionSquareclassNorm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.divisionSquareclassNorm_commutes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.divisionSquareclass_mem_norm_kernel_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.divisionSquareclass_x_sub_root": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.divisionSquares": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "CertifiedSelmer.Mathlib389.CubicField.division_power_discriminant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.dyadicPlace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.dyadicPlace_absNorm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.dyadicPlace_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.dyadic_count_eq_norm_valuation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.dyadic_even_of_square_norm": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -111,6 +294,61 @@
       "Quot.sound",
       "propext"
     ],
+    "CertifiedSelmer.Mathlib389.CubicField.exists_norm_one_unit_of_even_valuations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.exists_real_embedding_beta_between_two_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.exists_unit_of_even_valuations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.exists_unit_of_square_fractional_ideal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.explicitClass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.explicitClass_eq_chosen_of_even_away_dyadic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.explicitClass_eq_of_mul_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.explicitNormSquareClasses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.fieldSquareclassNorm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.fieldSquareclassNorm_eq_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.fieldSquares": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "CertifiedSelmer.Mathlib389.CubicField.field_discriminant": [
       "Classical.choice",
       "Quot.sound",
@@ -126,12 +364,32 @@
       "Quot.sound",
       "propext"
     ],
+    "CertifiedSelmer.Mathlib389.CubicField.four_descent_representatives": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "CertifiedSelmer.Mathlib389.CubicField.gZ_shift": [
       "Classical.choice",
       "Quot.sound",
       "propext"
     ],
     "CertifiedSelmer.Mathlib389.CubicField.g_irreducible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.global_point_of_even_away_dyadic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.global_point_of_even_valuations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.idealTwoNorm_eq": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -181,6 +439,25 @@
       "Quot.sound",
       "propext"
     ],
+    "CertifiedSelmer.Mathlib389.CubicField.no_integral_point_at_singular_residue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.no_padic_point_at_singular_residue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.no_point_at_singular_residue_of_prime": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.normSquareKernelEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "CertifiedSelmer.Mathlib389.CubicField.norm_X_sub_theta": [
       "Classical.choice",
       "Quot.sound",
@@ -191,12 +468,37 @@
       "Quot.sound",
       "propext"
     ],
+    "CertifiedSelmer.Mathlib389.CubicField.norm_descentUnitP": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.norm_descentUnitQ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "CertifiedSelmer.Mathlib389.CubicField.norm_encode": [
       "Classical.choice",
       "Quot.sound",
       "propext"
     ],
+    "CertifiedSelmer.Mathlib389.CubicField.norm_square_kernel_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.norm_square_kernel_finrank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "CertifiedSelmer.Mathlib389.CubicField.numberField": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.odd_absNorm_of_ne_dyadic": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -211,12 +513,32 @@
       "Quot.sound",
       "propext"
     ],
+    "CertifiedSelmer.Mathlib389.CubicField.pointP": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.pointQ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.pointR": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "CertifiedSelmer.Mathlib389.CubicField.powerBasis_dim": [
       "Classical.choice",
       "Quot.sound",
       "propext"
     ],
     "CertifiedSelmer.Mathlib389.CubicField.powerBasis_discriminant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.primeQuotientEquiv": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -231,12 +553,46 @@
       "Quot.sound",
       "propext"
     ],
+    "CertifiedSelmer.Mathlib389.CubicField.rationalSquares": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "CertifiedSelmer.Mathlib389.CubicField.repr_encode": [
       "Classical.choice",
       "Quot.sound",
       "propext"
     ],
+    "CertifiedSelmer.Mathlib389.CubicField.representative_has_global_point": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.scaled_equation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "CertifiedSelmer.Mathlib389.CubicField.shifted_eisenstein": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.singular_lift_identity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.squareclassNorm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.squareclassNorm_eq_fst": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.squareclassNorm_mk": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -256,6 +612,21 @@
       "Quot.sound",
       "propext"
     ],
+    "CertifiedSelmer.Mathlib389.CubicField.unitNorm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.unitNorm_isSquare_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.unitNorm_neg_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "CertifiedSelmer.Mathlib389.CubicField.unitP_no_square_in_integers_mod_eight": [
       "Classical.choice",
       "Quot.sound",
@@ -267,6 +638,31 @@
       "propext"
     ],
     "CertifiedSelmer.Mathlib389.CubicField.unitP_not_isSquare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.unitSquareclassEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.unitSquares": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.unit_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.unit_rank_mod_torsion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CertifiedSelmer.Mathlib389.CubicField.unit_squareclass_eq_one_iff": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -307,22 +703,40 @@
       "propext"
     ]
   },
+  "division_algebra_squareclass_norm_compatibility_formalized": true,
+  "division_algebra_squareclass_transport_formalized": true,
+  "dyadic_norm_valuation_identity_formalized": true,
+  "dyadic_parity_from_square_norm_formalized": true,
+  "even_valuations_square_norm_to_global_point_formalized": true,
+  "even_valuations_to_unit_squareclass_formalized": true,
+  "field_squareclass_norm_kernel_formalized": true,
+  "four_candidate_global_points_formalized": true,
+  "four_global_descent_representatives_formalized": true,
   "lean_version": "Lean (version 4.20.0, x86_64-unknown-linux-gnu, commit 77cfc4d1a4f6, Release)",
+  "local_kummer_images_formalized": false,
   "mathlib_revision": "c211948581bde9846a99e32d97a03f0d5307c31e",
   "modulo_eight_integer_ring_obstruction_formalized": true,
+  "padic_389_singular_residue_exclusion_formalized": true,
   "rank_theorem_formalized": false,
+  "selmer_exactness_formalized": false,
   "source_sha256": {
     "../lean/CertifiedSelmer/FullDescent389.lean": "22167708af1e5825aeb760a6eb6f6ebd560ce3b38bc74d1f07abacee066c155e",
-    "Audit.lean": "81ad6a31a479ba402f48a6c0257ae92c37b4f22bb90b6faec785f758ed122f91",
-    "ClassNumber389.lean": "5c9d729e6f1b84111b7f324454f38341a62cd48cdb1fad1039e04e1eb6d83847",
+    "Audit.lean": "2652773d85c1c51e38add2c9d341e446758dc3dc3c5ebc9c0276d8a7d9f4e1da",
+    "ClassNumber389.lean": "df1f52f7e5a0a06762906cafeb2ae5e8bb5a9f8ca541c4578e846fc522cbe1a4",
     "ClassNumber389Tests.lean": "aa050c03d9aae9b97cbc3d898ed1891fc91d07cfb1dfdcb0c236058adbfae108",
     "CubicField389.lean": "1b23d04ea92fadd583b99e7d90a448cf85448f8a67921eaad802da0ffcad8739",
     "CubicField389Tests.lean": "fdd4c1f1a47c8dcc1a5777618ff9fb2720adf32226f6a6fc82eccca53c515f32",
     "Curve389.lean": "dddb0896d158bea9104301a4ea9220fc046ebcd3f1594bd2baee8ae2f664f4f4",
+    "DivisionSquareclasses389.lean": "b85fd7b4ae1b08d43e44b74de20027187057883c383ce79ca9aa10bbc8760035",
+    "GlobalKummer389.lean": "3b2f70ebeb8ea2a5cc0b79daf5b0ffcdf8acddabe42ba1dd5ff37b58e5328945",
+    "KummerSquareclasses389.lean": "a5e214487284b0c61b5c400416a195c35cd445479b2cc8c0e3f19e5773100d94",
+    "LocalConditions389.lean": "2929b328d459ea7665252ecb470e0b398eeff57adf0d6a40056375aba7978d7e",
+    "UnitSquareclasses389.lean": "c322fd0ec6e168036807b6baeb5843bf68b7a0cdd3d217a48d996e3373901185",
+    "UnitSquareclasses389Tests.lean": "76f5ab2223b024f97aafbac7df31941ef2107c12213405b75797496d3ae57327",
     "lake-manifest.json": "b96dfc8ccb7d86115b9b549369a4b0a9c2bf5d08f4141b444a4b3fd171996441",
-    "lakefile.toml": "b40ae02ab6184ae33be72caa060911b4aff1e8f1fa04fdd916bb49f9988a6ba3",
+    "lakefile.toml": "667eaec6b13efb42d5ad801bde1959cdc4de3bc9708060a8497a9314a1810301",
     "lean-toolchain": "b1a88ff98b9eb4f96aaf762f9d1ef0e692c9e52a80c51bbb58f3686a6f01571f",
-    "replay.py": "1887b1e968c6bafb29b6da432da5480cbdbe98c870f4fcea5b71fb58b522297b"
+    "replay.py": "97f086acfe7cda0cca4078af03dfc5a6231dda8680700aa58302c33ba2587b18"
   },
   "status": "kernel_replay_passed"
 }

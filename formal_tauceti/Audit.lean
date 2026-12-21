@@ -16,10 +16,15 @@ import Local389
 #print axioms CertifiedSelmer.Cohomology389.range_cohomologicalMap_eq_norm_kernel
 #print axioms CertifiedSelmer.Cohomology389.chosenExplicit_mem_norm_kernel
 #print axioms CertifiedSelmer.Cohomology389.cohomologicalMap_mem_range_iff
+#print axioms CertifiedSelmer.Cohomology389.selmerComparison
 #print axioms CertifiedSelmer.Cohomology389.rationalPlace389
 #print axioms CertifiedSelmer.Cohomology389.rationalPlace389_valuation_prime
 #print axioms CertifiedSelmer.Cohomology389.rationalPlace389_valuation_two
 #print axioms CertifiedSelmer.Cohomology389.rationalPlace389_valuation_discriminant
 #print axioms CertifiedSelmer.Cohomology389.divisionCubic_discriminant
+#print axioms CertifiedSelmer.Cohomology389.dyadicPlaces
+#print axioms CertifiedSelmer.Cohomology389.range_mu_at_odd_place_unramified
+#print axioms CertifiedSelmer.Cohomology389.selmer_class_unramified_outside_two
 #print axioms CertifiedSelmer.Cohomology389.range_mu_at_389_unramified
 #print axioms CertifiedSelmer.Cohomology389.local_condition_at_389_unramified
+#print axioms CertifiedSelmer.Cohomology389.rationalSelmerComparison

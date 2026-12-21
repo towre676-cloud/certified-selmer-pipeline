@@ -26,6 +26,15 @@ and therefore of the restriction of every global class satisfying the local
 389 Kummer condition. It includes local two-torsion and nonintegral coordinates
 through the generic theorem, rather than adding them as hypotheses.
 
+The stronger target `selmer_class_unramified_outside_two` applies to **every**
+element of the explicit Selmer group. At any odd place, `v(2)=1`; since 389 is
+prime in `𝓞 ℚ`, its valuation is either 1 or `exp(-1)`. Thus the cubic
+discriminant `2^8·389` has valuation at least `exp(-1)` at every such place.
+The local-image theorem and semilocal comparison put every Selmer class in
+`A(S,2)`, with `S` precisely the primes containing 2. The two comparison
+definitions specialize the genuine cohomological–explicit equivalence,
+including the family of all finite completions together with the real place.
+
 Pins: Lean `v4.38.0-rc1`, Mathlib
 `59eeb892afd065d2c2235b764388c2ea2f47e00b`, and Tau Ceti
 [`9417c6f053b8881b189573ee368b2d9a9610d05a`](https://github.com/TauCetiProject/TauCeti/tree/9417c6f053b8881b189573ee368b2d9a9610d05a)

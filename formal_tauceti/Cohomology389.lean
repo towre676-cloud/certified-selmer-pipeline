@@ -8,13 +8,14 @@ import Mathlib.Tactic.FinCases
 This project deliberately has a separate modern dependency pin. It does not yet
 import the older project's maximal-order, class-number or valuation proofs. -/
 
-public section
+@[expose] public section
 noncomputable section
 namespace CertifiedSelmer.Cohomology389
 
 open WeierstrassCurve Polynomial
 open TauCeti
 open TauCeti.ContCohomology
+open scoped Classical
 
 def original : WeierstrassCurve ℚ := ⟨0, 1, 1, -2, 0⟩
 def W : WeierstrassCurve ℚ := ⟨0, 4, 0, -32, 16⟩
@@ -46,7 +47,7 @@ def chosenExplicit (i : Fin 4) : W.toAffine.M := W.toAffine.μ₀ (chosen i)
 /-- The four values are 1 and the x-T descent classes at 0, 4 and -8. -/
 theorem chosenExplicit_coordinates (i : Fin 4) :
     chosenExplicit i = ![1, W.toAffine.μX 0, W.toAffine.μX 4, W.toAffine.μX (-8)] i := by
-  fin_cases i <;> rfl
+  fin_cases i <;> simp [chosenExplicit, chosen, pointP, pointQ, pointR]
 
 /-- Actual H¹ Kummer classes, compared with the explicit étale-algebra descent map. -/
 theorem chosen_cohomological_kummer_comparison (i : Fin 4) :

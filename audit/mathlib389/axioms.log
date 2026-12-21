@@ -82,3 +82,156 @@
  Quot.sound]
 'CertifiedSelmer.Mathlib389.CubicField.integers_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CertifiedSelmer.Mathlib389.CubicField.class_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.exists_real_embedding_beta_between_two_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.primeQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.unit_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.unit_rank_mod_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.unitNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.unitNorm_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.unitSquareclassEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.squareclassNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.squareclassNorm_eq_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.normSquareKernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.norm_square_kernel_finrank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.norm_square_kernel_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.unitNorm_isSquare_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.descentUnitP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.descentUnitQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.norm_descentUnitP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.norm_descentUnitQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.descentUnitP_normalizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.descentUnitQ_normalizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.descentUnitP_nonsquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.descentUnitQ_nonsquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.descentUnitProduct_nonsquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.classP_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.classQ_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.classP_mul_classQ_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.explicitNormSquareClasses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.exists_unit_of_square_fractional_ideal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.exists_unit_of_even_valuations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.unitSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.coe_unitNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.squareclassNorm_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.coe_descentUnitP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.coe_descentUnitQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.classP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.classQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.unit_squareclass_eq_one_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.exists_norm_one_unit_of_even_valuations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.four_descent_representatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.pointP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.pointQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.pointR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.scaled_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.descentValue_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.descentValue_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.descentValue_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.beta_sub_three_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.descentValue_chosen_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.representative_has_global_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.global_point_of_even_valuations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.dyadicPlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.dyadicPlace_absNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.dyadicPlace_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.odd_absNorm_of_ne_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.idealTwoNorm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.dyadic_count_eq_norm_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.dyadic_even_of_square_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.divisionCubic_mod389' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.singular_lift_identity' depends on axioms: [propext, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.no_point_at_singular_residue_of_prime' depends on axioms: [propext, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.no_integral_point_at_singular_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.no_padic_point_at_singular_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.fieldSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.explicitClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.rationalSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.fieldSquareclassNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.fieldSquareclassNorm_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.explicitClass_eq_of_mul_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.chosenPointClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.chosenPointClass_eq_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.chosenPointClass_mem_norm_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.global_point_of_even_away_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.explicitClass_eq_chosen_of_even_away_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.divisionSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.divisionSquareclassEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.divisionSquareclassNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.divisionSquareclassNorm_commutes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.divisionSquareclass_mem_norm_kernel_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.divisionAlgebraEquiv_x_sub_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertifiedSelmer.Mathlib389.CubicField.divisionSquareclass_x_sub_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
